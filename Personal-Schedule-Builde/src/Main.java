@@ -1,5 +1,4 @@
 import java.util.ArrayList;
-import java.util.List;
 public class Main {
     public static void main(String[] args) {
         //WHOLE SCHEDULE
@@ -8,8 +7,8 @@ public class Main {
         System.out.println();
 
         ArrayList<Event> events = collectEvents();
-
-        System.out.println("You entered " + events.size() + " event(s)");
+        ArrayList<Homework> homework = collectHomework();
+        System.out.println("You entered " + events.size() + " event(s) and " + homework.size() + " homework assignment(s)");
 
         }
 
@@ -49,5 +48,17 @@ public class Main {
             System.out.println("Added " + name);
         }
         return events;
+    }
+
+    private static ArrayList<Homework> collectHomework() {
+        ArrayList<Homework> hw = new ArrayList<>();
+        while (Input.askYesNo("Are you adding homework or a study session?")) {
+            String name = Input.askText("What is it called?");
+            int slots = Input.askHoursAsSlots("How many hours will it take?");
+            int due = Input.askDay("What day is it due?");
+            hw.add(new Homework(name, slots, due));
+            System.out.println("Added " + name);
+        }
+        return hw;
     }
 }

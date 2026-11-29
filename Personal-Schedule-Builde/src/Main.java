@@ -8,7 +8,10 @@ public class Main {
 
         ArrayList<Event> events = collectEvents();
         ArrayList<Homework> homework = collectHomework();
-        System.out.println("You entered " + events.size() + " event(s) and " + homework.size() + " homework assignment(s)");
+        Day[] week = Day.newWeek();
+        Scheduler scheduler = new Scheduler(week);
+        ArrayList<String> warnings = scheduler.placeEvents(events);
+        System.out.println("Events placed! Warnings: " + warnings.size());
 
         }
 

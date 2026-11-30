@@ -8,7 +8,7 @@ I am trying to solve time management and balance my schedule. I have clubs, clas
 A Java command line tool that takes an input of my classes, clubs, exams, and due dates; it then runs the data through various methods to produce a daily schedule telling me what to work on and when, based on what time I have available and estimated time needed for assignments and studying.
 
 ## Tech Stack
-Language: Java, HTML
+Language: Java
 External tools: IntelliJ IDEA
 
 ## Setup
@@ -50,8 +50,10 @@ Monday
 ## Roadmap
 •	 [X] Build schedule with user input
 •	 [] Design “pretty” layout
-•	 [] Build big overview calendar
-
+•	 [X] Build big overview calendar
+Planned to make HTML, but couldnt within time framee
+##DEMO
+https://drive.google.com/file/d/1UGJaQRZqN0-X9xqwNilalzFjNIdbkdtB/view?usp=drivesdk
 ## Author
 Kiera Bruton 
 https://github.com/kjanebruton

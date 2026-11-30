@@ -8,9 +8,20 @@ public class Main {
 
         ArrayList<Event> events = collectEvents();
         ArrayList<Homework> homework = collectHomework();
+        //BUILD AND FILL WEEK
         Day[] week = Day.newWeek();
         Scheduler scheduler = new Scheduler(week);
-        ArrayList<String> warnings = scheduler.placeEvents(events);
+
+        //WARNINGS
+        ArrayList<String> warnings = new ArrayList<>();
+        ArrayList<String> eventWarnings = scheduler.placeEvents(events);
+        for (String w : eventWarnings) {
+            warnings.add(w);
+        }
+        ArrayList<String> hwWarnings = scheduler.placeHomework(homework);
+        for (String w: hwWarnings) {
+            warnings.add(w);
+        }
         System.out.println("Events placed! Warnings: " + warnings.size());
 
         }

@@ -22,8 +22,8 @@ public class Main {
         for (String w: hwWarnings) {
             warnings.add(w);
         }
-        System.out.println("Events placed! Warnings: " + warnings.size());
-
+        Overview view = new Overview();
+        view.displaySchedule(week, warnings);
         }
 
 

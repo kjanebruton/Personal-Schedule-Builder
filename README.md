@@ -9,11 +9,17 @@ A Java command line tool that takes an input of my classes, clubs, exams, and du
 
 ## Tech Stack
 Language: Java, HTML
+External tools: IntelliJ IDEA
 
 ## Setup
+1: Make sure you have a java compiler and Git downloaded
+2: Clone my repo in terminal
 git clone https://github.com/kjanebruton/Personal-Schedule-Builder 
-cd Personal-Schedule-
-(Unfinished)
+cd Personal-Schedule-Builder
+3: Compile
+javac -d out src/*.java
+4: Run program 
+java -cp out Main
 
 ## Usage
 Type in correct input for assignments, classes, etc. If input is correct, program will output a schedule
@@ -42,9 +48,9 @@ Monday
 7:30: Go to CS 193
 
 ## Roadmap
-•	 Scheduled output for each day
-•	 Design “pretty” layout
-•	Build big overview calendar
+•	 [X] Build schedule with user input
+•	 [] Design “pretty” layout
+•	 [] Build big overview calendar
 
 ## Author
 Kiera Bruton 
